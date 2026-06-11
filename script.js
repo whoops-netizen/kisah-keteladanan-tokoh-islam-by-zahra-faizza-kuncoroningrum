@@ -1,7 +1,7 @@
 let semuaTokoh = [];
 let kategoriAktif = "Semua";
 
-fetch("data/tokoh.json")
+fetch("tokoh.json")
   .then(response => response.json())
   .then(data => {
     semuaTokoh = data;
